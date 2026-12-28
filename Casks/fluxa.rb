@@ -1,6 +1,6 @@
 cask "fluxa" do
-  version "0.4.3"
-  sha256 "75b942f679415b76b63cae0d113e62ae98732bbec074a5b5730929e98417d5aa"
+  version "0.4.4"
+  sha256 "000afe1858409025dce9a3224bf7ffd235b00cfe9a71cce742d936e3c6c7ced9"
 
   url "https://github.com/FluxaMedia/fluxa/releases/download/v#{version}/fluxa-#{version}-macos-arm64.dmg"
   name "Fluxa"
